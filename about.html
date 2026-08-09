@@ -1,107 +1,105 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="합정 셔츠룸 비교, 합정에서 가장 핫한 셔츠룸 정보를 한눈에. 예약은 010-6279-0862. 티어3 PBN 사이트.">
-    <meta name="keywords" content="합정 셔츠룸, 합정 셔츠룸 비교, 합정 셔츠룸 추천, 합정 셔츠룸 가격, 합정 유흥">
-    <meta name="bpaas-design-system" content="editorial-apple">
-    <meta name="bpaas-design-theme" content="kr-mono-chrome">
-    <meta property="og:title" content="합정 셔츠룸 정보 - 진짜 정보는 여기">
-    <meta property="og:description" content="합정 셔츠룸 비교, 합정에서 가장 핫한 셔츠룸 정보를 한눈에. 예약은 010-6279-0862. 티어3 PBN 사이트.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://hapjeong-review-trend.program-school.online/about.html">
-    <title>합정 셔츠룸 정보 - 진짜 정보는 여기</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #000; color: #f5f5f7; line-height: 1.6; overflow-x: hidden; }
-        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
-        header { background: rgba(0,0,0,0.95); backdrop-filter: blur(20px); border-bottom: 1px solid #1d1d1f; position: fixed; width: 100%; z-index: 1000; }
-        nav { display: flex; justify-content: space-between; align-items: center; height: 64px; }
-        .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; }
-        .logo span { font-size: 20px; font-weight: 700; background: linear-gradient(135deg, #f5f5f7, #86868b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -0.5px; }
-        .nav-links { display: flex; gap: 32px; list-style: none; }
-        .nav-links a { color: #86868b; text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.3s; letter-spacing: -0.2px; }
-        .nav-links a:hover { color: #f5f5f7; }
-        .nav-cta { background: #f5f5f7; color: #000; padding: 8px 20px; border-radius: 20px; font-size: 13px; font-weight: 600; text-decoration: none; transition: all 0.3s; letter-spacing: -0.2px; }
-        .nav-cta:hover { background: #fff; transform: scale(1.02); }
-        .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
-        .hamburger span { width: 24px; height: 2px; background: #f5f5f7; transition: 0.3s; }
-        @media (max-width: 768px) {
-            .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; background: rgba(0,0,0,0.98); flex-direction: column; padding: 24px; gap: 20px; }
-            .nav-links.active { display: flex; }
-            .hamburger { display: flex; }
-            .nav-cta { display: none; }
-        }
-        .hero { padding: 160px 0 100px; text-align: center; }
-        .hero h1 { font-size: 56px; font-weight: 800; letter-spacing: -1.5px; line-height: 1.1; margin-bottom: 20px; background: linear-gradient(135deg, #f5f5f7 0%, #86868b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero p { font-size: 22px; color: #86868b; max-width: 600px; margin: 0 auto 40px; font-weight: 400; letter-spacing: -0.3px; }
-        .hero-cta { display: inline-block; background: #f5f5f7; color: #000; padding: 16px 48px; border-radius: 40px; font-size: 18px; font-weight: 600; text-decoration: none; transition: all 0.3s; letter-spacing: -0.3px; }
-        .hero-cta:hover { background: #fff; transform: scale(1.03); }
-        .section { padding: 80px 0; }
-        .section-title { font-size: 40px; font-weight: 700; margin-bottom: 48px; letter-spacing: -1px; color: #f5f5f7; }
-        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
-        .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
-        .card { background: #1d1d1f; border-radius: 24px; padding: 32px; transition: transform 0.3s; }
-        .card:hover { transform: translateY(-4px); }
-        .card h3 { font-size: 22px; font-weight: 600; margin-bottom: 12px; letter-spacing: -0.5px; }
-        .card p { color: #86868b; font-size: 15px; line-height: 1.7; }
-        .card .price { font-size: 28px; font-weight: 700; color: #f5f5f7; margin: 16px 0 8px; }
-        .card .tag { display: inline-block; background: #2d2d2f; color: #86868b; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 500; margin-bottom: 12px; }
-        .faq-item { border-bottom: 1px solid #1d1d1f; padding: 24px 0; cursor: pointer; }
-        .faq-item h4 { font-size: 18px; font-weight: 600; color: #f5f5f7; margin-bottom: 8px; }
-        .faq-item p { color: #86868b; font-size: 15px; display: none; padding-top: 8px; }
-        .faq-item.active p { display: block; }
-        .tel-button { display: inline-flex; align-items: center; gap: 8px; background: #f5f5f7; color: #000; padding: 14px 32px; border-radius: 40px; font-size: 16px; font-weight: 600; text-decoration: none; transition: all 0.3s; margin-top: 24px; }
-        .tel-button:hover { background: #fff; transform: scale(1.02); }
-        .comparison-table { width: 100%; border-collapse: collapse; margin-top: 32px; }
-        .comparison-table th { text-align: left; padding: 16px 20px; background: #1d1d1f; color: #f5f5f7; font-weight: 600; font-size: 14px; }
-        .comparison-table td { padding: 16px 20px; border-bottom: 1px solid #1d1d1f; color: #86868b; font-size: 14px; }
-        .comparison-table tr:hover td { color: #f5f5f7; }
-        .highlight { color: #f5f5f7; font-weight: 500; }
-        .cta-section { text-align: center; padding: 80px 0; }
-        .cta-section h2 { font-size: 36px; font-weight: 700; margin-bottom: 16px; letter-spacing: -1px; }
-        .cta-section p { color: #86868b; font-size: 18px; margin-bottom: 32px; }
-        @media (max-width: 768px) {
-            .hero h1 { font-size: 36px; }
-            .hero p { font-size: 18px; }
-            .grid-2 { grid-template-columns: 1fr; }
-            .grid-3 { grid-template-columns: 1fr; }
-            .section-title { font-size: 28px; }
-            .comparison-table { font-size: 12px; }
-            .comparison-table th, .comparison-table td { padding: 12px 14px; }
-        }
-        .location-block { background: #1d1d1f; border-radius: 24px; padding: 32px; margin-top: 32px; }
-        .location-block h4 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
-        .location-block p { color: #86868b; font-size: 15px; line-height: 1.8; }
-    </style>
-  <link rel="canonical" href="https://hapjeong-review-trend.program-school.online/about.html">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="합정 셔츠룸 비교, 합정에서 가장 핫한 셔츠룸 정보를 한눈에. 티어3 PBN 사이트.">
+ <meta name="keywords" content="합정 셔츠룸, 합정 셔츠룸 비교, 합정 셔츠룸 추천, 합정 셔츠룸 가격, 합정 유흥">
+ <meta property="og:title" content="합정 셔츠룸 정보 - 진짜 정보는 여기">
+ <meta property="og:description" content="합정 셔츠룸 비교, 합정에서 가장 핫한 셔츠룸 정보를 한눈에. 티어3 PBN 사이트.">
+ <meta property="og:type" content="website">
+ <meta property="og:url" content="https://hapjeong-review-trend.program-school.online/about.html">
+ <title>합정 셔츠룸 정보 - 진짜 정보는 여기</title>
+ <style>
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+ body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #000; color: #f5f5f7; line-height: 1.6; overflow-x: hidden; }
+ .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+ header { background: rgba(0,0,0,0.95); backdrop-filter: blur(20px); border-bottom: 1px solid #1d1d1f; position: fixed; width: 100%; z-index: 1000; }
+ nav { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+ .logo { display: flex; align-items: center; gap: 8px; text-decoration: none; }
+ .logo span { font-size: 20px; font-weight: 700; background: linear-gradient(135deg, #f5f5f7, #86868b); -webkit-background-clip: text; -webkit-text-fill-color: transparent; letter-spacing: -0.5px; }
+ .nav-links { display: flex; gap: 32px; list-style: none; }
+ .nav-links a { color: #86868b; text-decoration: none; font-size: 14px; font-weight: 500; transition: color 0.3s; letter-spacing: -0.2px; }
+ .nav-links a:hover { color: #f5f5f7; }
+ .nav-cta { background: #f5f5f7; color: #000; padding: 8px 20px; border-radius: 20px; font-size: 13px; font-weight: 600; text-decoration: none; transition: all 0.3s; letter-spacing: -0.2px; }
+ .nav-cta:hover { background: #fff; transform: scale(1.02); }
+ .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; }
+ .hamburger span { width: 24px; height: 2px; background: #f5f5f7; transition: 0.3s; }
+ @media (max-width: 768px) {
+ .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; background: rgba(0,0,0,0.98); flex-direction: column; padding: 24px; gap: 20px; }
+ .nav-links.active { display: flex; }
+ .hamburger { display: flex; }
+ .nav-cta { display: none; }
+ }
+ .hero { padding: 160px 0 100px; text-align: center; }
+ .hero h1 { font-size: 56px; font-weight: 800; letter-spacing: -1.5px; line-height: 1.1; margin-bottom: 20px; background: linear-gradient(135deg, #f5f5f7 0%, #86868b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+ .hero p { font-size: 22px; color: #86868b; max-width: 600px; margin: 0 auto 40px; font-weight: 400; letter-spacing: -0.3px; }
+ .hero-cta { display: inline-block; background: #f5f5f7; color: #000; padding: 16px 48px; border-radius: 40px; font-size: 18px; font-weight: 600; text-decoration: none; transition: all 0.3s; letter-spacing: -0.3px; }
+ .hero-cta:hover { background: #fff; transform: scale(1.03); }
+ .section { padding: 80px 0; }
+ .section-title { font-size: 40px; font-weight: 700; margin-bottom: 48px; letter-spacing: -1px; color: #f5f5f7; }
+ .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+ .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+ .card { background: #1d1d1f; border-radius: 24px; padding: 32px; transition: transform 0.3s; }
+ .card:hover { transform: translateY(-4px); }
+ .card h3 { font-size: 22px; font-weight: 600; margin-bottom: 12px; letter-spacing: -0.5px; }
+ .card p { color: #86868b; font-size: 15px; line-height: 1.7; }
+ .card .price { font-size: 28px; font-weight: 700; color: #f5f5f7; margin: 16px 0 8px; }
+ .card .tag { display: inline-block; background: #2d2d2f; color: #86868b; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 500; margin-bottom: 12px; }
+ .faq-item { border-bottom: 1px solid #1d1d1f; padding: 24px 0; cursor: pointer; }
+ .faq-item h4 { font-size: 18px; font-weight: 600; color: #f5f5f7; margin-bottom: 8px; }
+ .faq-item p { color: #86868b; font-size: 15px; display: none; padding-top: 8px; }
+ .faq-item.active p { display: block; }
+ .tel-button { display: inline-flex; align-items: center; gap: 8px; background: #f5f5f7; color: #000; padding: 14px 32px; border-radius: 40px; font-size: 16px; font-weight: 600; text-decoration: none; transition: all 0.3s; margin-top: 24px; }
+ .tel-button:hover { background: #fff; transform: scale(1.02); }
+ .comparison-table { width: 100%; border-collapse: collapse; margin-top: 32px; }
+ .comparison-table th { text-align: left; padding: 16px 20px; background: #1d1d1f; color: #f5f5f7; font-weight: 600; font-size: 14px; }
+ .comparison-table td { padding: 16px 20px; border-bottom: 1px solid #1d1d1f; color: #86868b; font-size: 14px; }
+ .comparison-table tr:hover td { color: #f5f5f7; }
+ .highlight { color: #f5f5f7; font-weight: 500; }
+ .cta-section { text-align: center; padding: 80px 0; }
+ .cta-section h2 { font-size: 36px; font-weight: 700; margin-bottom: 16px; letter-spacing: -1px; }
+ .cta-section p { color: #86868b; font-size: 18px; margin-bottom: 32px; }
+ @media (max-width: 768px) {
+ .hero h1 { font-size: 36px; }
+ .hero p { font-size: 18px; }
+ .grid-2 { grid-template-columns: 1fr; }
+ .grid-3 { grid-template-columns: 1fr; }
+ .section-title { font-size: 28px; }
+ .comparison-table { font-size: 12px; }
+ .comparison-table th, .comparison-table td { padding: 12px 14px; }
+ }
+ .location-block { background: #1d1d1f; border-radius: 24px; padding: 32px; margin-top: 32px; }
+ .location-block h4 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+ .location-block p { color: #86868b; font-size: 15px; line-height: 1.8; }
+ </style>
+ <link rel="canonical" href="https://hapjeong-review-trend.program-school.online/about.html">
   <meta name="twitter:card" content="summary">
 </head>
 <body>
-    <header>
-        <nav class="container">
-            <a href="/" class="logo">
-                <span>합정셔츠룸비교</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="/">홈</a></li>
-                <li><a href="/compare">비교</a></li>
-                <li><a href="/info">정보</a></li>
-            </ul>
-            <a href="tel:010-6279-0862" class="nav-cta">010-6279-0862</a>
-            <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('active')">
-                <span></span><span></span><span></span>
-            </button>
-        </nav>
-    </header>
+ <header>
+ <nav class="container">
+ <a href="/" class="logo">
+ <span>합정셔츠룸비교</span>
+ </a>
+ <ul class="nav-links">
+ <li><a href="/">홈</a></li>
+ <li><a href="/compare">비교</a></li>
+ <li><a href="/info">정보</a></li>
+ </ul>
+ 
+ <button class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+ 
+ </button>
+ </nav>
+ </header>
 
 <main class="container">
 <section class="hero">
 <p class="tag">합정 지역 정보</p>
 <h1>합정 셔츠룸, 무엇을 기준으로 비교할까</h1>
 <p>합정 일대에는 운영 방식이 서로 다른 셔츠룸이 다수 위치해 있다. 이 페이지는 특정 업소의 우열을 가리기보다 비교할 때 확인하면 좋은 기준을 정리한 안내 자료다.</p>
-<a class="hero-cta tel-button" href="tel:010-6279-0862">010-6279-0862</a>
+
 </section>
 
 <section class="section">
@@ -174,7 +172,7 @@
 <section class="cta-section highlight">
 <h2 class="section-title">문의</h2>
 <p>비교 기준에 대해 더 궁금한 점이 있으면 전화로 문의할 수 있다.</p>
-<p><a class="tel-button" href="tel:010-6279-0862">010-6279-0862</a></p>
+
 </section>
 </main>
 
